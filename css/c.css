@@ -1,0 +1,212 @@
+/* Reset and base styles */
+body, h1, h2, h3, p, table, th, td {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Body background and padding */
+body {
+    background: linear-gradient(to right, #e9f1ff, #ffffff);
+    padding: 20px;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    background-color: #004aad;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+header h1 {
+    font-size: 2.5em;
+    letter-spacing: 1px;
+}
+
+/* Live dot animation */
+header::after {
+    content: "● LIVE";
+    color: #ff4d4d;
+    position: absolute;
+    right: 30px;
+    top: 22px;
+    font-weight: bold;
+    animation: blink 1s infinite;
+    font-size: 1.1em;
+}
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.4; }
+    100% { opacity: 1; }
+}
+
+/* Section layout */
+section {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 1200px;
+    margin: auto;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    color: #003580;
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 1.1em;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+/* Tables */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #fefefe;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease-in-out;
+}
+
+.table th, .table td {
+    padding: 14px 16px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 1em;
+}
+
+.table th {
+    background-color: #004aad;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.table tr:nth-child(even) {
+    background-color: #f3f7ff;
+}
+
+.table tr:hover {
+    background-color: #d8e8ff;
+    transition: 0.3s ease;
+}
+
+/* Highlight striker/bowler */
+.table td:first-child {
+    font-weight: 500;
+    color: #333;
+}
+
+/* Manually style "*" for striker (since :contains is not supported in CSS) */
+.table td:first-child.striker {
+    font-weight: bold;
+    color: #e63946;
+}
+
+/* Match status paragraph */
+section > p {
+    background-color: #e9f5ff;
+    padding: 10px 15px;
+    border-left: 4px solid #0077cc;
+    margin: 10px auto;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: 500;
+}
+
+/* Navigation (if needed) */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 0;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #004aad;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background-color: #f2f6ff;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #dbe9ff;
+}
+
+/* Responsive for mobile */
+@media screen and (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    .table th, .table td {
+        font-size: 0.95em;
+        padding: 10px 6px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    p {
+        font-size: 1em;
+    }
+}
+
+/* NEW: Soft glow for active rows */
+.table tr td:first-child:hover {
+    text-shadow: 0 0 4px #0066ff99;
+    transition: 0.3s ease-in-out;
+}
+
+/* NEW: Winner announcement highlight */
+.win-msg {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px 16px;
+    border-left: 5px solid #28a745;
+    font-weight: bold;
+    border-radius: 6px;
+    margin: 15px auto;
+    text-align: center;
+    display: inline-block;
+}
+
+/* NEW: Draw message */
+.draw-msg {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 12px 16px;
+    border-left: 5px solid #ffc107;
+    font-weight: bold;
+    border-radius: 6px;
+    margin: 15px auto;
+    text-align: center;
+    display: inline-block;
+}
