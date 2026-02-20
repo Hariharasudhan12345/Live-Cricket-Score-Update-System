@@ -1,4 +1,4 @@
-# CSEKU_SDP_2017_ScoreUpdate
+# Live-Cricket-Score-Update-System
 
 
 
