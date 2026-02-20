@@ -3,24 +3,7 @@
 
 
 
-
-Project Title: Score Update
-
-
-
 Project Description:
+This is a web-based Live Cricket Scoreboard that provides real-time score updates. The system allows a Super Admin to create and manage multiple cricket matches and assign Admins to control each game. General users can view live match scores and updates automatically, ensuring a smooth and interactive experience.
 
-        Programming Language: HTML, CSS, PHP & JAVAScript
-
-        Database: MySql
-
-        
-
-
-	
-Project Description:
-
-	This is the project of Live Cricket Score Board with Auto Update.
-	In this project super admin can create multiple Cricket matches and assign
-	a admin to control the game.
-	General users can see those games status with auto update.
+Technologies Used: HTML, CSS, JavaScript, PHP, MySQL
